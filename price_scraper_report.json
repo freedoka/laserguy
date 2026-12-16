@@ -1,10 +1,16 @@
 {
-  "updated_at_utc": "2026-12-16T01:26:06.474278+00:00",
+  "updated_at_utc": "2026-12-16T16:12:03.696172+00:00",
   "source_url": "https://www.baduc.ro/metalurgice/2501-tabla-neagra-lbc",
   "selection_rule": "highest normalized price per m² among all S235JR variants of each thickness",
   "json_path": "materials.steel.thicknesses[].sheet_price_lei_m2",
   "price_field": "sheet_price_lei_m2",
-  "changes": [],
+  "changes": [
+    {
+      "thickness_mm": 5.0,
+      "old_price": 248,
+      "new_price": 258
+    }
+  ],
   "checked_thicknesses": [
     {
       "material_key": "steel",
@@ -102,13 +108,13 @@
     {
       "material_key": "steel",
       "thickness_mm": 5.0,
-      "selected_price_lei_m2": 248,
-      "highest_source_price_lei_m2": 247.91,
+      "selected_price_lei_m2": 258,
+      "highest_source_price_lei_m2": 257.73,
       "selected_variant": {
-        "width_mm": 1000.0,
-        "length_mm": 2000.0,
-        "area_m2": 2.0,
-        "price_text": "495.82 LEI / buc"
+        "width_mm": 1500.0,
+        "length_mm": 6000.0,
+        "area_m2": 9.0,
+        "price_text": "257.73 LEI / mp"
       },
       "all_variants": [
         {
@@ -124,8 +130,8 @@
           "width_mm": 1500.0,
           "length_mm": 6000.0,
           "area_m2": 9.0,
-          "price_text": "247.75 LEI / mp",
-          "price_lei_m2": 247.75
+          "price_text": "257.73 LEI / mp",
+          "price_lei_m2": 257.73
         }
       ],
       "old_price_lei_m2": 248
